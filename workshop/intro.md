@@ -9,34 +9,45 @@ Aan het einde van deze workshop zul je:
 - Eenvoudige interactieve grafische projecten kunnen maken.
 - Inzicht hebben in hoe je Cables.gl kunt integreren in je eigen webprojecten.
 
+<iframe style="width:640px;height:480px;border:0px;" src="https://cables.gl/view/XUDGXw"></iframe>
+
 ## Wat je nodig hebt
 
 - Een laptop met internettoegang.
-- Een moderne webbrowser (bij voorkeur Google Chrome of Firefox).
+- Een moderne webbrowser (Firefox voor extra punten). 
 - Een account op [Cables.gl](https://cables.gl).
 
 ## Programma
 
-1. **Introductie tot Cables.gl** (15 min)
-    - Wat is Cables.gl? yapyap
-    - Voorbeelden van projecten gemaakt met Cables.gl.
+1. **Opzetten van een Cables.gl project** (5 min)
+    - eenvoudig opzetten van een project
 
-2. **Basisprincipes en Interface** (20 min)
-    - Navigeren door de interface.
-    - Basiscomponenten en hun functies.
+2. **Basis Planeet maken met animatie** (15 min)
+    - Planeet aanmaken via Sphere-node.
+    - Textures toevoegen.
 
-3. **Eerste Project** (30 min)
-    - Stap-voor-stap handleiding voor het maken van een eenvoudig project.
-    - Gebruik van nodes en verbindingen.
+3. **De ring van Saturnus toevoegen** (10 min)
+    - Leren hoe men shapes kan schalen en roteren.
 
-4. **Integratie en Publicatie** (15 min)
-    - Hoe je je project kunt integreren in een website.
-    - Publicatieopties en delen van je werk.
+4. **Ruimte achtergrond toevoegen** (5 min)
+    - Planes/vierkanten gebruiken om achtergronden aan te passen van een scene.
 
-We hopen dat je veel zult leren en plezier zult hebben tijdens deze workshop. Laten we beginnen!
+5. **Sidebar toevoegen met interacties** (15 min)
+    - Sidebar linken met een slider.
+    - Variabelen aanmaken en linken aan planeet + orbitalcontrols.
+
+6. **Ruimteschip toevoegen die de muis volgt** (15 min)
+    - Leren werken met mouseinteractions.
+
+7. **Cables.gl scene op een website zetten** (15 min)
+    - leren hoe een scene in een website te incorporeren.
+
+8. **Extras toevoegen bij tijd over** (10 min)
+    - Maan toevoegen aan de scene.
+    - Zelf objecten toevoegen.
 
 ## Vragen?
 
-Als je vragen hebt tijdens de workshop, aarzel dan niet om deze te stellen. We zijn hier om je te helpen!
+Als je vragen hebt tijdens de workshop, aarzel dan niet om deze te stellen. Ik ben hier om je te helpen!
 
 Veel succes en plezier!
