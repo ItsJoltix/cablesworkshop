@@ -8,9 +8,9 @@ hero:
   actions:
     - theme: brand
       text: Start de workshop
-      link: /markdown-examples
+      link: /workshop/intro
   image:
-    src: /assets/images/saturn.png
+    src: /images/saturn.png
     alt: "Workshop Image"
     style: "width: 100%; max-width: 400px; margin: 0 auto; display: block;"
   style: "text-align: center;"
