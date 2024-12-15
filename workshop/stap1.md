@@ -1,85 +1,18 @@
-# Markdown Extension Examples
+# Opzetten van een Cables.gl project (5 min)
 
-This page demonstrates some of the built-in markdown extensions provided by VitePress.
+## Voorbereiding
 
-## Syntax Highlighting
+1. Ga naar de [Cables.gl website](https://cables.gl).
+2. Maak een account aan of log in als je al een account hebt.
+3. Klik op "New Project" om een nieuw project te starten (empty project).
+4. Eenmaal in het project, klik op "Patch Settings" en wijzig de naam.
+5. Wijzig hier ook de patch naar "Public", voeg minstens 2 "tags" toe en kies 1 van de "licences".
+6. Klik vervolgens op "Save".
 
-VitePress provides Syntax Highlighting powered by [Shiki](https://github.com/shikijs/shiki), with additional features like line-highlighting:
+Nu ben je klaar om te beginnen met het opzetten van je project.
 
-**Input**
+## Settings demonstratie
 
-````md
-```js{4}
-export default {
-  data () {
-    return {
-      msg: 'Highlighted!'
-    }
-  }
-}
-```
-````
+Visuele weergave van settings veranderen:
 
-**Output**
-
-```js{4}
-export default {
-  data () {
-    return {
-      msg: 'Highlighted!'
-    }
-  }
-}
-```
-
-## Custom Containers
-
-**Input**
-
-```md
-::: info
-This is an info box.
-:::
-
-::: tip
-This is a tip.
-:::
-
-::: warning
-This is a warning.
-:::
-
-::: danger
-This is a dangerous warning.
-:::
-
-::: details
-This is a details block.
-:::
-```
-
-**Output**
-
-::: info
-This is an info box.
-:::
-
-::: tip
-This is a tip.
-:::
-
-::: warning
-This is a warning.
-:::
-
-::: danger
-This is a dangerous warning.
-:::
-
-::: details
-This is a details block.
-:::
-
-## More
-
-Check out the documentation for the [full list of markdown extensions](https://vitepress.dev/guide/markdown).
+![Cables.gl Project Setup](/gifs/changesettings.gif)

@@ -16,7 +16,14 @@ export default defineConfig({
         text: 'Workshop',
         items: [
           { text: 'Introductie', link: '/workshop/intro' },
-          { text: 'Stap 1', link: '/workshop/stap1' }
+          { text: 'Stap 1', link: '/workshop/stap1' },
+          { text: 'Stap 2', link: '/workshop/stap2' },
+          { text: 'Stap 3', link: '/workshop/stap3' },
+          { text: 'Stap 4', link: '/workshop/stap4' },
+          { text: 'Stap 5', link: '/workshop/stap5' },
+          { text: 'Stap 6', link: '/workshop/stap6' },
+          { text: 'Stap 7', link: '/workshop/stap7' },
+          { text: 'Stap 8', link: '/workshop/stap8' },
         ]
       }
     ],

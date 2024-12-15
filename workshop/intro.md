@@ -22,15 +22,16 @@ Aan het einde van deze workshop zul je:
 1. **Opzetten van een Cables.gl project** (5 min)
     - eenvoudig opzetten van een project
 
-2. **Basis Planeet maken met animatie** (15 min)
+2. **Ruimte achtergrond toevoegen** (5 min)
+    - Planes/vierkanten gebruiken om achtergronden aan te passen van een scene.
+
+
+3. **Basis Planeet maken met animatie** (15 min)
     - Planeet aanmaken via Sphere-node.
     - Textures toevoegen.
 
-3. **De ring van Saturnus toevoegen** (10 min)
+4. **De ring van Saturnus toevoegen** (10 min)
     - Leren hoe men shapes kan schalen en roteren.
-
-4. **Ruimte achtergrond toevoegen** (5 min)
-    - Planes/vierkanten gebruiken om achtergronden aan te passen van een scene.
 
 5. **Sidebar toevoegen met interacties** (15 min)
     - Sidebar linken met een slider.
