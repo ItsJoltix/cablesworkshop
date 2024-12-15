@@ -18,7 +18,7 @@ Aan het einde van deze workshop zul je:
 ## Programma
 
 1. **Introductie tot Cables.gl** (15 min)
-    - Wat is Cables.gl?
+    - Wat is Cables.gl? yapyap
     - Voorbeelden van projecten gemaakt met Cables.gl.
 
 2. **Basisprincipes en Interface** (20 min)
