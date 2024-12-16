@@ -9,19 +9,22 @@
 
 
 ::: details Visuele oplossing
-![Cables.gl Sphere toevoegen](/gifs/spheretoevoegen.gif)
+![Cables.gl Torus toevoegen](/gifs/torus.gif)
 :::
 
-## Overerving van textures.
+## Overerving van textures
 
 In plaats van nog eens een "PhongMaterial" node toe te voegen en een "Texture" node, kunnen we gebruik maken van overerving.
 
-1. Om dit te doen, verplaats de "PhongMaterial" naar voor de "Transform" node van de "Sphere". 
-2. Nu kan je de connectie van de "Transform" node voor de "Torus" ook verbinden met deze "PhongMaterial" ipv met de "OrbitControls."
-3. Nu zou jouw "Torus" ook de texture van Saturnus hebben.
+1. Om dit te doen, verplaats de "PhongMaterial" naar voor de "OrbitControls" node van de "Sphere". 
+2. Nu zou jouw "Torus" ook de texture van Saturnus hebben.
+
+::: tip
+Schudden met een node, disconnecteert deze van al zijn connecties.
+:::
 
 ::: details Visuele oplossing
-![Cables.gl Sphere toevoegen](/gifs/spheretoevoegen.gif)
+![Cables.gl overerving van textures](/gifs/overerving.gif)
 :::
 
 ## Animatie toevoegen aan de Torus
@@ -30,7 +33,7 @@ In plaats van nog eens een "PhongMaterial" node toe te voegen en een "Texture" n
 2. In de timer kan je zelf een snelheid kiezen voor de rotatie van de Torus.
 3. Eenmaal je dit gedaan hebt, heb je Saturnus nagemaakt! :tada:
 
-::: details Visuele oplossing
-![Cables.gl Rotation Toevoegen](/gifs/rotation.gif)
+::: tip
+Kopieer gewoon de "Timer" node van de Transform voor de Sphere of verbind die Timer node met de rotZ van de Transform voor de Torus (dit is eigen preferentie).
 :::
 
