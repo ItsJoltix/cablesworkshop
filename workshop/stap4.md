@@ -2,31 +2,33 @@
 
 ## Torus toevoegen
 
-1. Voeg een "Transform" node toe aan de "Sequence".
+1. Voeg nog een "Transform" node toe aan de "OrbitControls".
 2. Voeg hieraan een "Torus" node toe. 
-3. Voeg nu aan de de OrbitControls een "Transform" node toe.
-4. Voeg nu hieraan de "Sphere" node toe, zet de radius op 0.25.
-5. Nu zou je in de render een sphere in het centrum zien. 
+3. Verander de "RotX" parameter van de Transform naar 90°.
+4. Verander de "InnerRadius" parameter van de torus aan naar 0.02 en de "OuterRadius" naar 0.6.
 
 
 ::: details Visuele oplossing
 ![Cables.gl Sphere toevoegen](/gifs/spheretoevoegen.gif)
 :::
 
-## Texture aan de Sphere toevoegen
+## Overerving van textures.
 
-1. Net zoals in de vorige stap moet je nu een texture aan de Sphere geven.
-2. Doet dit weer met behulp van de "PhongMaterial" node en de "Texture" node.
+In plaats van nog eens een "PhongMaterial" node toe te voegen en een "Texture" node, kunnen we gebruik maken van overerving.
 
-[Download de Saturn texture](/textures/saturn.jpg){ download="saturn.jpg" }
+1. Om dit te doen, verplaats de "PhongMaterial" naar voor de "Transform" node van de "Sphere". 
+2. Nu kan je de connectie van de "Transform" node voor de "Torus" ook verbinden met deze "PhongMaterial" ipv met de "OrbitControls."
+3. Nu zou jouw "Torus" ook de texture van Saturnus hebben.
 
+::: details Visuele oplossing
+![Cables.gl Sphere toevoegen](/gifs/spheretoevoegen.gif)
+:::
 
+## Animatie toevoegen aan de Torus
 
-## Animatie toevoegen aan de Sphere
-
-1. Voeg een "Timer" node toe aan de Transform node (connect dit aan het "rotY" connectiepunt).
-2. In de timer kan je zelf een snelheid kiezen voor de rotatie van de planeet.
-3. Eenmaal je dit gedaan heb, heb je eenvoudig een planeet met een rotatie aangemaakt.
+1. Voeg een "Timer" node toe aan de Transform node (connect dit aan het "rotZ" connectiepunt).
+2. In de timer kan je zelf een snelheid kiezen voor de rotatie van de Torus.
+3. Eenmaal je dit gedaan hebt, heb je Saturnus nagemaakt! :tada:
 
 ::: details Visuele oplossing
 ![Cables.gl Rotation Toevoegen](/gifs/rotation.gif)
