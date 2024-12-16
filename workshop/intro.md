@@ -40,12 +40,14 @@ Aan het einde van deze workshop zul je:
 6. **Ruimteschip toevoegen die de muis volgt** (15 min)
     - Leren werken met mouseinteractions.
 
-7. **Cables.gl scene op een website zetten** (15 min)
+7. **Cables.gl scene op een website zetten** (10 min)
     - leren hoe een scene in een website te incorporeren.
 
-8. **Extras toevoegen bij tijd over** (10 min)
+8. **Extras toevoegen bij tijd over** (15 min)
     - Maan toevoegen aan de scene.
     - Zelf objecten toevoegen.
+    - Daag jezelf uit en verken nieuwe nodes die we nog niet besproken hebben.
+    - Anderen helpen als ze vast zitten.
 
 ## Vragen?
 
