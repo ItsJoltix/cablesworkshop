@@ -16,6 +16,7 @@ Aan het einde van deze workshop zul je:
 - Een laptop met internettoegang.
 - Een moderne webbrowser (Firefox voor extra punten). 
 - Een account op [Cables.gl](https://cables.gl).
+- Eeb IDE naar keuze.
 
 ## Programma
 
